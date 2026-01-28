@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7sabatii</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Audio -->
+    <audio id="bg-audio" loop preload="auto">
+        <source src="GTA 5 - Pause_Main Menu OST Slowed + Reverb.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Snow Effect Canvas -->
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- Click Sound -->
+    <audio id="click-sound" preload="auto">
+        <source src="https://www.soundjay.com/buttons/sounds/button-09.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="container">
+        <!-- Top Panel -->
+        <div class="top-panel">
+            <img src="images/banner.gif" alt="" class="panel-banner">
+            <img src="images/avatar.gif" alt="" class="panel-avatar">
+        </div>
+
+        <h1 class="title">Амен</h1>
+
+        <!-- Scrolling Bio -->
+        <div class="bio-wrapper">
+            <div class="bio-text" id="bio-text">
+                ✦ Creator • Dreamer • Explorer ✦ Welcome to my world ✦ Follow for more ✦ Creator • Dreamer • Explorer ✦
+                Welcome to my world ✦ Follow for more ✦
+            </div>
+        </div>
+
+        <div class="links-list" id="links-list">
+            <!-- Links injected by JS -->
+        </div>
+
+        <!-- Share Button -->
+        <button class="share-btn" id="share-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path
+                    d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z" />
+            </svg>
+            Share
+        </button>
+
+        <!-- Visitor Counter -->
+        <div class="visitor-counter">
+            <span id="visitor-count">0</span> visitors
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
